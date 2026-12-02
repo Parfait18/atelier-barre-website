@@ -2,8 +2,6 @@
 
 Website for **Atelier Barre**, a fictional architecture and building studio in Cotonou, Benin, that
 designs and builds houses, shops and schools with compressed earth blocks made from local laterite.
-Built for the **Synent Technologies web development internship, Task 7: Multi-Page Website**. The
-shared navigation also covers **Task 4: Responsive Navigation Bar**.
 
 > Atelier Barre is invented for this exercise. People, projects, prices, the address and the phone
 > number are illustrative.

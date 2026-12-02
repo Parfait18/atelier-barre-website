@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Project | Synent Technologies web development internship, Task 7 (Multi-Page Website), also covering Task 4 (Responsive Navigation Bar) |
+| Project | Atelier Barre, multi-page website (personal project) |
 | Author | Parfait Ahouanto |
 | Version | 1.0.0 |
 | Status | Delivered |
